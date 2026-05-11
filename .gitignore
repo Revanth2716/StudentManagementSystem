@@ -1,0 +1,24 @@
+# Compiled class files
+*.class
+target/
+
+# Database file (don't push local DB to GitHub)
+*.db
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.eclipse
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
